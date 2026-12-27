@@ -1,0 +1,40 @@
+@font-face { font-family: "Baloo 2"; src: url("fonts/baloo2.ttf"); font-weight: 400 800; font-display: swap; }
+
+:root { --night: #0b1520; --panel: #101c27; --edge: #2a3946; --text: #e9e4d6; --quiet: #a9b0b3; --gold: #ffcf6b; --jade: #3be6b6; }
+
+* { box-sizing: border-box; }
+html { background: var(--night); color: var(--text); font: 17px/1.65 system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
+body { margin: 0 auto; padding: 0 20px; max-width: 980px; }
+h1, h2, .brand { font-family: "Baloo 2", system-ui, sans-serif; line-height: 1.2; font-weight: 600; text-wrap: balance; }
+h2 { color: var(--gold); font-size: 1.35rem; margin: 2.2em 0 .4em; }
+a { color: var(--jade); }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+.top { display: flex; align-items: center; gap: 12px; padding: 18px 0; }
+.brand { display: flex; align-items: center; gap: 10px; margin-right: auto; color: var(--text); font-size: 1.15rem; text-decoration: none; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+
+.hero { display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; padding: 28px 0 40px; }
+.hero h1 { font-size: clamp(2.1rem, 6vw, 3.3rem); margin: 0 0 .4em; }
+.hero p { color: var(--quiet); font-size: 1.1rem; max-width: 34em; }
+.soon { display: inline-block; margin-top: 10px; padding: 8px 20px; border: 1px solid var(--gold); border-radius: 99px; color: var(--gold); }
+.phone { display: block; width: 100%; height: auto; border: 1px solid var(--edge); border-radius: 26px; }
+.hero .phone { width: 270px; }
+
+.features { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--edge); }
+.features li { display: grid; grid-template-columns: 11em 1fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--edge); }
+.features b { color: var(--gold); font-weight: 600; }
+.boards { display: grid; grid-template-columns: repeat(2, minmax(0, 270px)); gap: 24px; justify-content: center; margin: 48px 0; }
+
+.document { max-width: 42em; margin: 0 auto; padding: 12px 0 24px; }
+.document h1 { font-size: 2.1rem; margin: .4em 0; }
+.document .date { color: var(--quiet); }
+
+footer { margin-top: 48px; padding: 24px 0 40px; border-top: 1px solid var(--edge); color: var(--quiet); font-size: .95rem; }
+footer a { margin-right: 18px; }
+
+@media (max-width: 720px) {
+    .hero { grid-template-columns: 1fr; gap: 28px; }
+    .hero .phone { margin: 0 auto; }
+    .features li { grid-template-columns: 1fr; gap: 2px; }
+}
